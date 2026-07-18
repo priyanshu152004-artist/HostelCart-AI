@@ -1,0 +1,18 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+
+.env
+server/.env
+
+dist/
+build/
+client/dist/
+
+.vscode/
+
+*.log
+
+# Vite cache
+node_modules/.vite/
+.kiro/
